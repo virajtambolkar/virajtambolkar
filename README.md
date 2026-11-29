@@ -17,7 +17,7 @@
 - Second-year **B.E. Computer Engineering** student at **Zeal College of Engineering & Research (SPPU), Pune, India**.
 - Focused on **full-stack web development, Core Java, C++, Data Structures, and exploring AI & emerging technologies**.
 - Participated in the **Smart India Hackathon (SIH) 2026** internal hackathon and actively building practical software projects.
-- Reach me at **your.email@gmail.com**
+- Reach me at **tambolkarviraj3106@gmail.com**
 
 ---
 
@@ -71,7 +71,7 @@
   <a href="https://github.com/virajtambolkar">
     <img src="https://img.shields.io/badge/GitHub-virajtambolkar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:your.email@gmail.com">
+  <a href="mailto:tambolkarviraj3106@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
